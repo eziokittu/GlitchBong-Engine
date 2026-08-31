@@ -33,9 +33,17 @@ The build copies `assets/` beside the executable automatically.
 
 ## Android
 
-The command-line Android build uses JDK 17, SDK platform 35, build-tools 35,
-NDK r28c, Android's CMake 3.31.6, and the checked-in Gradle wrapper. Android
-Studio is not required.
+The command-line Android build uses JDK 17, SDK platform 35, build-tools 35
+(plus build-tools 34 for Android Gradle Plugin compatibility), NDK r28c,
+Android's CMake 3.31.6, and the checked-in Gradle wrapper. Android Studio is not
+required.
+
+On a new machine, install JDK 17 and Android's official command-line tools, put
+them under an SDK root, then run the interactive package/license setup:
+
+```powershell
+.\scripts\setup-android.ps1
+```
 
 Build the debug APK:
 
@@ -103,4 +111,3 @@ or diagnosing a build.
 For Android and web, use the PowerShell scripts from VS Code's terminal. They
 set the platform environment and keep platform-specific build files outside the
 engine source folders.
-

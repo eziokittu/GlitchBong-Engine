@@ -60,9 +60,9 @@ hooks have default empty implementations.
 | Draw one sheet frame | `context.renderer.drawTexture(*texture, destination, &source);` |
 | Test point in rectangle | `rect.contains(point)` |
 | Resolve static collision | `gb::collision::moveAndSlide(actor, movement, walls);` |
-| Change scene | `context.scenes.replace(std::make_unique<NextScene>());` |
-| Pause with an overlay | `context.scenes.push(std::make_unique<PauseScene>());` |
-| Close overlay | `context.scenes.pop();` |
+| Change scene | `context.scenes.requestReplace(std::make_unique<NextScene>());` |
+| Pause with an overlay | `context.scenes.requestPush(std::make_unique<PauseScene>());` |
+| Close overlay | `context.scenes.requestPop();` |
 
 Check return values when loading assets or playing audio. A missing asset is
 reported in the debug log and returns an empty pointer or `false`.

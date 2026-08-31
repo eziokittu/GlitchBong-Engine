@@ -27,7 +27,7 @@ else()
     add_executable(MyGame src/main.cpp src/GameScene.cpp)
 endif()
 
-target_link_libraries(MyGame PRIVATE GlitchBongEngine)
+target_link_libraries(MyGame PRIVATE GlitchBong::Engine)
 target_compile_features(MyGame PRIVATE cxx_std_20)
 
 if(EMSCRIPTEN)
@@ -135,4 +135,3 @@ relative name for Windows, Android, and Emscripten.
 
 Build and test after every milestone on Windows. Build Android and web regularly
 so platform assumptions do not accumulate until the end.
-

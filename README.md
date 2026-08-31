@@ -88,6 +88,8 @@ management system until profiling proves a custom allocator is useful.
 Start with the [engine guide](docs/ENGINE-GUIDE.md), then use the
 [API quick reference](docs/API-QUICK-REFERENCE.md), [sandbox tour](docs/SANDBOX.md),
 [first-game tutorial](docs/tutorials/FIRST-GAME.md), and
-[platform guide](docs/PLATFORMS.md). [LEARNING.md](docs/LEARNING.md) explains the
+[platform guide](docs/PLATFORMS.md). The
+[build and dependency guide](docs/BUILD-AND-DEPENDENCIES.md) explains CMake and
+each installed library. [LEARNING.md](docs/LEARNING.md) explains the
 foundational code in more detail, while [ROADMAP.md](docs/ROADMAP.md) tracks what
 is intentionally still ahead.

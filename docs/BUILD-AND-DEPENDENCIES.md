@@ -85,7 +85,9 @@ profiling finds an allocation problem.
 - OpenJDK 17 runs Gradle and Android's build tools.
 - Gradle packages resources, Java SDL activity code, assets, and native `.so`
   files into an APK.
-- SDK platform/build-tools 35 compile and package the Android application.
+- SDK platform/build-tools 35 compile and package the Android application;
+  build-tools 34 is retained for the pinned Android Gradle plugin's compatibility
+  checks.
 - NDK r28c provides the ARM64 Clang compiler, C++ runtime, and Android CMake
   toolchain.
 - Android CMake 3.31.6 is the version requested by the checked-in Gradle host.
@@ -110,4 +112,3 @@ licensing work. The selected stack covers the common needs of a 2D roguelike:
 sprites, fonts, UI, effects, and compressed music. Add another dependency only
 after a concrete feature needs it, confirm Windows/Android/Emscripten support,
 pin its version, and add a small verification case.
-
