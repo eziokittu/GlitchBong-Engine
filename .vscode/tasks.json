@@ -1,0 +1,31 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "GlitchBong: configure",
+      "type": "shell",
+      "command": "cmake --preset windows-debug",
+      "problemMatcher": []
+    },
+    {
+      "label": "GlitchBong: build",
+      "type": "shell",
+      "command": "cmake --build --preset windows-debug",
+      "dependsOn": "GlitchBong: configure",
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    },
+    {
+      "label": "GlitchBong: test",
+      "type": "shell",
+      "command": "ctest --preset windows-debug",
+      "dependsOn": "GlitchBong: build",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
+

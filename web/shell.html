@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d1117">
+  <title>GlitchBong Engine Sandbox</title>
+  <style>
+    * { box-sizing: border-box; }
+    html, body { width: 100%; height: 100%; margin: 0; background: #0d1117; color: #d2dce8; }
+    body { display: grid; place-items: center; font: 14px system-ui, sans-serif; overflow: hidden; }
+    main { width: min(100vw, 1200px); }
+    canvas { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #0d1117; }
+    #status { padding: .5rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <canvas id="canvas" oncontextmenu="event.preventDefault()" tabindex="0"></canvas>
+    <div id="status">Loading GlitchBong Engine...</div>
+  </main>
+  <script>
+    var Module = {
+      canvas: document.getElementById('canvas'),
+      setStatus(text) { document.getElementById('status').textContent = text || ''; },
+      monitorRunDependencies(left) {
+        this.setStatus(left ? `Loading engine data (${left})...` : '');
+      }
+    };
+    window.addEventListener('error', event => Module.setStatus(`Error: ${event.message}`));
+  </script>
+  {{{ SCRIPT }}}
+</body>
+</html>

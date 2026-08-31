@@ -1,0 +1,12 @@
+/build/
+/out/
+/.cache/
+.DS_Store
+Thumbs.db
+*.user
+*.suo
+*.log
+android/.gradle/
+android/app/build/
+android/local.properties
+.emscripten
